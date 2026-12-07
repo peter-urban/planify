@@ -1,6 +1,3 @@
 [submodule "subprojects/chrono"]
 	path = subprojects/chrono
 	url = https://github.com/alainm23/chrono.git
-[submodule "subprojects/gxml-0.20"]
-	path = subprojects/gxml-0.20
-	url = https://gitlab.gnome.org/GNOME/gxml.git
